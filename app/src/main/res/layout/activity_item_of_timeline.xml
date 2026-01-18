@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/profile_image"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/yellow_picture"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/CircleImage"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="12dp"
+        />
+    <TextView
+        android:id="@+id/profile_name_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/unblast"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="22sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/profile_image"
+        android:layout_margin="12dp"
+        />
+    <TextView
+        android:id="@+id/hours_timer_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_2_hrs"
+        android:textStyle="bold"
+        android:textColor="@color/gray"
+        android:textSize="15sp"
+        app:layout_constraintTop_toBottomOf="@id/profile_name_text"
+        app:layout_constraintStart_toEndOf="@id/profile_image"
+        android:layout_margin="12dp"
+        />
+    <ImageView
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:src="@drawable/earth_icon"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toEndOf="@id/hours_timer_text"
+        app:layout_constraintTop_toBottomOf="@id/profile_name_text"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="8dp"
+        />
+    <TextView
+        android:id="@+id/post_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/buckle_up_because_change_is_coming_to_wordpress"
+        app:layout_constraintTop_toBottomOf="@id/profile_image"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="12dp"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+    <TextView
+        android:id="@+id/post_text2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/http_unblast_com_color_schemes"
+        android:textColor="@color/blue"
+        app:layout_constraintTop_toBottomOf="@id/post_text"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="12dp"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+    <ImageView
+        android:id="@+id/post_image"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:src="@drawable/yellow_picture"
+        android:scaleType="center"
+        app:layout_constraintTop_toBottomOf="@id/post_text2"
+        android:layout_marginTop="5dp"/>
+    <ImageView
+        android:id="@+id/like_react_icon"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:src="@drawable/like_react_icon"
+        app:layout_constraintTop_toBottomOf="@id/post_image"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="9dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_12"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/post_image"
+        app:layout_constraintStart_toEndOf="@id/like_react_icon"
+        android:layout_marginTop="9dp"
+        android:layout_marginStart="4dp" />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/Interactors_image"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:src="@drawable/yellow_picture"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/CircleImage"
+        app:layout_constraintTop_toBottomOf="@id/post_image"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="10dp"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_1_share"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/post_image"
+        app:layout_constraintEnd_toStartOf="@id/Interactors_image"
+        android:layout_marginTop="9dp"
+        android:layout_marginEnd="10dp" />
+    <View
+        android:id="@+id/line_under_like"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/gray2"
+        app:layout_constraintTop_toBottomOf="@id/Interactors_image"
+        android:layout_marginHorizontal="8dp"
+        android:layout_marginTop="9dp"/>
+    <LinearLayout
+        android:id="@+id/like_comment_share_linearlayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/line_under_like">
+
+        <!-- Like -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/lihe_icon"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/like"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Comment -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/commen_icont"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/comment"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Share -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/share_icon"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/share"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+    <View
+        android:id="@+id/line_under_reactsBar"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/gray2"
+        app:layout_constraintTop_toBottomOf="@id/like_comment_share_linearlayout"
+        android:layout_marginHorizontal="8dp"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
